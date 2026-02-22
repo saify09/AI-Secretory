@@ -1,0 +1,39 @@
+# Core
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.4
+pydantic-settings==2.3.4
+
+# LangChain / LangGraph
+langchain==0.2.6
+langchain-openai==0.1.14
+langchain-pinecone==0.1.2
+langgraph==0.1.19
+
+# Database
+sqlalchemy[asyncio]==2.0.31
+asyncpg==0.29.0
+alembic==1.13.1
+
+# Redis
+redis[hiredis]==5.0.7
+
+# HTTP
+httpx==0.27.0
+
+# Vector DB
+pinecone-client==4.0.0
+
+# Observability
+structlog==24.2.0
+prometheus-client==0.20.0
+opentelemetry-sdk==1.25.0
+opentelemetry-instrumentation-fastapi==0.46b0
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Utilities
+python-dotenv==1.0.1
+python-multipart==0.0.9
